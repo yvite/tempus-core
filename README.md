@@ -2,32 +2,34 @@
 
 **Creamos soluciones para problemas de negocios.**
 
-Tempus Core es una empresa en formación dedicada a crear soluciones digitales
-para negocios en general. Detectamos un problema operativo, lo convertimos en
-una herramienta sencilla y lo dejamos funcionando: reservas que se agendan
-solas, menús que se comparten con un enlace, catálogos que venden sin
-depender de una publicación, procesos repetidos que se automatizan.
+Somos un equipo que crea, automatiza y ordena. Detectamos un problema en la
+operación de un negocio y lo convertimos en una herramienta sencilla que
+queda funcionando. Trabajamos con inteligencia artificial como parte del
+proceso y dejamos todo registrado, ordenado y documentado.
 
-Trabajamos con inteligencia artificial como parte del proceso de diseño,
-desarrollo y operación. Todo lo que construimos queda registrado, ordenado y
-documentado, para que cualquier persona del equipo, o un programador que se
-sume, entienda qué se hizo, por qué y cómo continuar.
+## Qué podemos crear
 
-## Qué hacemos
+- **Páginas de reservas** para negocios que trabajan con horarios: el
+  cliente elige servicio, día y hora, sin que nadie tenga que contestar
+  mensajes todo el día.
+- **Menús digitales** para negocios de comida, que se comparten con un
+  enlace o un código QR.
+- **Catálogos digitales** para vendedores y para locales que venden a
+  clientes de otras ciudades o estados.
+- **CRMs** para ordenar clientes, seguimiento, ventas y cobranza en un solo
+  lugar.
+- **Automatizaciones** de tareas repetidas: respuestas, registros,
+  recordatorios, reportes y flujos completos de trabajo.
+- **Páginas y herramientas a la medida**: captura de datos, bases de datos
+  de clientes y negocios, controles, paneles, formularios inteligentes y lo
+  que el problema pida.
+- **Contenido y diseño con inteligencia artificial**: textos, imágenes y
+  videos cortos para redes sociales, con revisión humana de cada entrega.
+- **Contacto con tus clientes por el canal que convenga**: WhatsApp es una
+  opción más, junto con correo, formularios y notificaciones automáticas.
 
-- **Páginas de reservas**: para negocios que trabajan con horarios
-  (barberías, salones de belleza, estéticas, uñas, pestañas y más). El
-  cliente elige servicio, día y horario; la reserva llega al WhatsApp del
-  negocio. $299 MXN al mes, sin instalar nada.
-- **Menús digitales** para negocios de comida: platillos, fotos y precios en
-  un enlace; el pedido llega armado por WhatsApp. Desde $2,000 MXN.
-- **Catálogos para vendedores** de Marketplace y Facebook: todos los
-  productos en un solo enlace, con fotos y precios. Desde $2,000 MXN.
-- **Catálogos mayoristas** para locales que venden a clientes de otros
-  estados: precios de mayoreo, mínimos de compra y dinámica de envío, claros
-  desde el primer vistazo. Desde $2,000 MXN.
-- **Automatización e inteligencia artificial** aplicadas a problemas reales
-  de operación: respuestas, registros, seguimiento y tareas repetidas.
+Esto es una muestra. Si un negocio tiene un problema que se repite, hay una
+solución que podemos construir.
 
 ## Demostraciones en vivo
 
@@ -37,26 +39,24 @@ sume, entienda qué se hizo, por qué y cómo continuar.
 
 ## Cómo trabajamos
 
-1. **Entender el problema**: qué le quita tiempo o ventas al negocio hoy.
+1. **Entender el problema**: qué quita tiempo, ventas u orden hoy.
 2. **Diseñar la solución más simple que lo resuelva**: sin funciones de
    relleno, pensada para usarse desde el celular.
-3. **Construir y registrar**: código versionado en este repositorio, cambios
+3. **Crear y registrar**: código versionado en este repositorio, cambios
    documentados y decisiones explicadas.
 4. **Publicar y verificar en vivo**: cada entrega se prueba en su dirección
    real antes de darse por terminada.
-5. **Mejorar con datos**: lo que los clientes usan se fortalece; lo que no,
-   se ajusta.
+5. **Mejorar con datos**: lo que se usa se fortalece; lo que no, se ajusta.
 
 ## Tecnología
 
 - HTML, CSS y JavaScript sin frameworks: páginas ligeras que cargan rápido
   en cualquier celular, incluso con datos limitados.
-- Supabase como base de datos en la nube: negocios, servicios y reservas.
-  La llave pública (anon key) viaja en el código del navegador por diseño;
-  la seguridad la aplican las reglas de acceso (RLS) de la base de datos.
-  Nunca se publican llaves privadas ni contraseñas en este repositorio.
-- Vercel para publicar las páginas en internet.
-- WhatsApp como canal de llegada de reservas y pedidos.
+- Supabase como base de datos en la nube. La llave pública (anon key) viaja
+  en el código del navegador por diseño; la seguridad la aplican las reglas
+  de acceso (RLS) de la base de datos. Nunca se publican llaves privadas ni
+  contraseñas en este repositorio.
+- Vercel para publicar en internet.
 - Inteligencia artificial en diseño, contenido, automatización y operación
   diaria, con revisión humana de cada entrega.
 
@@ -64,7 +64,7 @@ sume, entienda qué se hizo, por qué y cómo continuar.
 
 ```
 tempus-core/
-├── portafolio/          Página principal de Tempus (oferta, precios, demos)
+├── portafolio/          Página principal de Tempus
 │   ├── index.html
 │   └── assets/          Imágenes del portafolio
 └── demos/
@@ -76,14 +76,6 @@ tempus-core/
         ├── agenda.js    Lógica de la agenda
         └── img/         Fotos de servicios
 ```
-
-## Cómo funciona una reserva
-
-1. El negocio comparte su enlace en WhatsApp, Facebook, Instagram o Google.
-2. El cliente elige servicio, día y horario disponibles.
-3. Confirma con su nombre y WhatsApp.
-4. La reserva se guarda en la base de datos y el negocio la recibe por
-   WhatsApp. Los horarios ocupados dejan de mostrarse.
 
 ## Colaborar
 
