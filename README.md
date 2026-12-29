@@ -23,6 +23,12 @@ proceso y dejamos todo registrado, ordenado y documentado.
 - **Páginas y herramientas a la medida**: captura de datos, bases de datos
   de clientes y negocios, controles, paneles, formularios inteligentes y lo
   que el problema pida.
+- **Aplicaciones para Android**: apps para celular con Kotlin, el lenguaje
+  oficial de Android, o con Flutter y React Native cuando conviene compartir
+  código.
+- **Programas para Windows**: aplicaciones de escritorio con C# y .NET, la
+  vía nativa de Microsoft, o con Electron y Tauri reutilizando tecnología
+  web.
 - **Contenido y diseño con inteligencia artificial**: textos, imágenes y
   videos cortos para redes sociales, con revisión humana de cada entrega.
 - **Contacto con tus clientes por el canal que convenga**: WhatsApp es una
@@ -50,8 +56,15 @@ solución que podemos construir.
 
 ## Tecnología
 
-- HTML, CSS y JavaScript sin frameworks: páginas ligeras que cargan rápido
-  en cualquier celular, incluso con datos limitados.
+- **Web**: HTML, CSS y JavaScript, con TypeScript cuando el proyecto crece.
+  Páginas ligeras que cargan rápido en cualquier celular, incluso con datos
+  limitados.
+- **Android**: Kotlin con Jetpack Compose para apps nativas; Dart con
+  Flutter o JavaScript/TypeScript con React Native para compartir código.
+- **Windows**: C# con .NET y WinUI para programas nativos; Electron o Tauri
+  para programas de escritorio con interfaz web.
+- **Datos y automatización**: SQL en Supabase, Python y JavaScript para
+  procesos, integraciones y flujos automáticos.
 - Supabase como base de datos en la nube. La llave pública (anon key) viaja
   en el código del navegador por diseño; la seguridad la aplican las reglas
   de acceso (RLS) de la base de datos. Nunca se publican llaves privadas ni
@@ -82,7 +95,3 @@ tempus-core/
 Este repositorio es público a manera de portafolio. Si eres programador y
 quieres proponer una mejora, abre un Pull Request: revisamos cada cambio
 antes de integrarlo, para mantener el código ordenado y entendible.
-
-## Contacto
-
-Yair Vite — WhatsApp: https://wa.me/525649677503
